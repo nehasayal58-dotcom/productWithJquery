@@ -1,0 +1,30 @@
+﻿@model List< practice_project.Models.Teacher>
+@{
+    ViewData["Title"] = "Teacher List";
+}
+
+<h2>Teacher List</h2>
+
+<p>
+    <a asp-action="Create" class="btn btn-primary">Add Teacher</a>
+</p>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Teacher Id</th>
+            <th>Teacher Name</th>
+            <th>Subject</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.TeacherId</td>
+                <td>@item.TeacherName</td>
+                <td>@item.SubjectName</td>
+            </tr>
+        }
+    </tbody>
+</table>

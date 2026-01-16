@@ -1,0 +1,18 @@
+﻿@model practice_project.Models.Subject
+@{
+    ViewData["Title"] = "Edit Subject";
+}
+
+<h2>Edit Subject</h2>
+
+<form asp-action="Edit" method="post">
+    <input type="hidden" asp-for="SubjectId" />
+
+    <div class="form-group">
+        <label>Subject Name</label>
+        <input asp-for="SubjectName" class="form-control" required />
+    </div>
+    <br />
+    <button type="submit" class="btn btn-primary">Update</button>
+    <a asp-action="Index" class="btn btn-secondary">Back</a>
+</form>
